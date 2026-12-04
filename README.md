@@ -47,5 +47,6 @@ It then calculates important trade-risk values.
 ## Disclaimer
 
 TradeGuard AI is an educational risk-management project. It does not guarantee profits or provide financial advice.
+
  ##Project Demonstration Video
 [watch TradeGuard AI Presenetation]  https://drive.google.com/file/d/18J5WVRG1XftFeSw6ijsvUAaLTDa3km98/view?usp=drivesdk
